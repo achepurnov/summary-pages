@@ -68,11 +68,11 @@
 
 <div class="container stats-row">
     <div class="stat-item">
-        <div class="num">10</div>
+        <div class="num">14</div>
         <div class="label">Сессий</div>
     </div>
     <div class="stat-item">
-        <div class="num">~10</div>
+        <div class="num">~13</div>
         <div class="label">Часов работы</div>
     </div>
     <div class="stat-item">
@@ -80,7 +80,7 @@
         <div class="label">Версии сайта</div>
     </div>
     <div class="stat-item">
-        <div class="num">30+</div>
+        <div class="num">50+</div>
         <div class="label">Правок</div>
     </div>
 </div>
@@ -92,22 +92,22 @@
             <div class="col-card">
                 <div class="badge">v1</div>
                 <h3>Основная версия</h3>
-                <div class="url"><a href="https://fond-omsk.netlify.app" target="_blank">fond-omsk.netlify.app</a></div>
-                <p style="font-size:14px;color:#555;">Базовая версия для заказчика, все финальные правки применены.</p>
+                <div class="url"><a href="https://achepurnov.github.io/fond-omsk/" target="_blank">achepurnov.github.io/fond-omsk/</a></div>
+                <p style="font-size:14px;color:#555;">GitHub Pages. Все правки применены, фото производства в хедере.</p>
             </div>
             <div class="col-card">
                 <div class="badge">v2</div>
                 <h3>Редизайн</h3>
-                <div class="url"><a href="https://fond-omsk.netlify.app/v2.html" target="_blank">fond-omsk.netlify.app/v2.html</a></div>
-                <p style="font-size:14px;color:#555;">Экспериментальная версия с новым дизайном, анимациями и структурой.</p>
+                <div class="url"><a href="https://achepurnov.github.io/fond-omsk/v2.html" target="_blank">achepurnov.github.io/fond-omsk/v2.html</a></div>
+                <p style="font-size:14px;color:#555;">Экспериментальный редизайн с анимациями, градиентами, JSON-LD.</p>
             </div>
         </div>
         <div class="two-col" style="grid-template-columns:1fr;">
             <div class="col-card">
-                <div class="badge">GitHub Pages</div>
-                <h3>Текущий хостинг</h3>
-                <div class="url"><a href="https://achepurnov.github.io/fond-omsk/" target="_blank">achepurnov.github.io/fond-omsk/</a></div>
-                <p style="font-size:14px;color:#555;">Перенесён с Netlify (закончились кредиты). Автоматический деплой через Git.</p>
+                <div class="badge" style="background:#888;">Netlify</div>
+                <h3>Старый хостинг (недоступен)</h3>
+                <div class="url">fond-omsk.netlify.app</div>
+                <p style="font-size:14px;color:#555;">Исчерпан лимит 300 бесплатных деплоев, перенесено на GitHub Pages 02.07.</p>
             </div>
         </div>
     </div>
@@ -227,13 +227,49 @@
 
         <div class="session">
             <div class="time">
+                <div class="hours">1.5</div>
+                <div class="unit">часа</div>
+            </div>
+            <div class="body">
+                <h3>11. Фото производства в хедер</h3>
+                <p>Замена SVG-подложки на реальное фото промышленного производства (ЭЛОУ-АВТ, ОНПЗ). Цветокоррекция, градиентный оверлей в стилистике сайта, подбор прозрачности для читаемости текста.</p>
+                <div class="tags"><span class="tag">v1</span><span class="tag">дизайн</span><span class="tag">фото</span></div>
+            </div>
+        </div>
+
+        <div class="session">
+            <div class="time">
                 <div class="hours">0.5</div>
                 <div class="unit">часа</div>
             </div>
             <div class="body">
-                <h3>10. Карта в контакты</h3>
-                <p>Добавлена интерактивная карта OpenStreetMap с меткой в секцию контактов. По клику — Яндекс.Карты с маршрутом.</p>
-                <div class="tags"><span class="tag">v1</span><span class="tag">контакты</span></div>
+                <h3>12. Цвет заголовка + удаление эмодзи</h3>
+                <p>Цвет заголовка изменён на зелёный #5A9A4E (в тон логотипа). Удалены все эмодзи со страницы. Исправлена методология — шаги в одну линию (flex-wrap: nowrap).</p>
+                <div class="tags"><span class="tag">v1</span><span class="tag">типографика</span><span class="tag">дизайн</span></div>
+            </div>
+        </div>
+
+        <div class="session">
+            <div class="time">
+                <div class="hours">1</div>
+                <div class="unit">час</div>
+            </div>
+            <div class="body">
+                <h3>13. Бейджи, ставки, документы</h3>
+                <p>Бейджи «★ Лучшая ставка» только для займов 1%. «Ответственный инвестор»: ставка 1% → 1–5%, убрана рамка и бейдж. Бейджи «★ Популярная» на «Приоритетная продукция» и «Проекты развития». Кнопки документов выровнены по нижнему краю (margin-top: auto). Откат вкладок документов — обратно две секции.</p>
+                <div class="tags"><span class="tag">v1</span><span class="tag">займы</span><span class="tag">документы</span></div>
+            </div>
+        </div>
+
+        <div class="session">
+            <div class="time">
+                <div class="hours">0.3</div>
+                <div class="unit">часа</div>
+            </div>
+            <div class="body">
+                <h3>14. Финальные правки и деплой</h3>
+                <p>Репозиторий переклонирован (повреждён .git), все файлы актуализированы, запушины на GitHub Pages. Финальный прогон: 100+ компаний, ★ Популярная, текст заголовка, методология. Сайт жив на achepurnov.github.io/fond-omsk/.</p>
+                <div class="tags"><span class="tag">v1</span><span class="tag">деплой</span><span class="tag">финал</span></div>
             </div>
         </div>
     </div>
@@ -245,14 +281,16 @@
         <div class="what-list">
             <div class="what-item"><span class="check">✓</span><p>Две версии сайта (v1 — основная, v2 — редизайн)</p></div>
             <div class="what-item"><span class="check">✓</span><p>Адаптивная вёрстка под все устройства</p></div>
-            <div class="what-item"><span class="check">✓</span><p>Страница 404, Open Graph метатеги, фавикон</p></div>
-            <div class="what-item"><span class="check">✓</span><p>Промышленный фон в хедере (SVG, полупрозрачный)</p></div>
-            <div class="what-item"><span class="check">✓</span><p>6 программ льготных займов с бейджами лучших ставок</p></div>
+            <div class="what-item"><span class="check">✓</span><p>Фото производства в хедере (ЭЛОУ-АВТ, ОНПЗ)</p></div>
+            <div class="what-item"><span class="check">✓</span><p>Страница 404, Open Graph метатеги, SVG-фавикон</p></div>
+            <div class="what-item"><span class="check">✓</span><p>6 программ льготных займов с бейджами ★</p></div>
             <div class="what-item"><span class="check">✓</span><p>Форма заявки с выбором цели (кластер / займ)</p></div>
+            <div class="what-item"><span class="check">✓</span><p>Методология работы — 5 этапов в линию</p></div>
+            <div class="what-item"><span class="check">✓</span><p>Бейджи «★ Лучшая ставка» и «★ Популярная»</p></div>
             <div class="what-item"><span class="check">✓</span><p>Документы для скачивания (анкета, соглашение, PDF)</p></div>
-            <div class="what-item"><span class="check">✓</span><p>Интерактивная карта в контактах</p></div>
-            <div class="what-item"><span class="check">✓</span><p>Деплой на GitHub Pages, бекап, Git-история</p></div>
-            <div class="what-item"><span class="check">✓</span><p>2 хостинга: Netlify (закончился) → GitHub Pages (текущий)</p></div>
+            <div class="what-item"><span class="check">✓</span><p>Интерактивная карта OpenStreetMap в контактах</p></div>
+            <div class="what-item"><span class="check">✓</span><p>Деплой на GitHub Pages, миграция с Netlify</p></div>
+            <div class="what-item"><span class="check">✓</span><p>50+ правок по обратной связи заказчика</p></div>
         </div>
     </div>
 </section>
